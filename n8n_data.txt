@@ -20,9 +20,10 @@
       },
       {
         "item_name": "Jeans",
-        "item_price": 30,
+        "item_price": 90,
         "item_size": "L"
       }
     ]
   }
+
 }
